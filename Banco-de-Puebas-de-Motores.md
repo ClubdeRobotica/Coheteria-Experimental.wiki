@@ -12,3 +12,6 @@ python banco_motores.py
 ```
 Una vez realizado esto, se debe abrir una ventana como se ve a continuación:
 ![](https://github.com/ClubdeRobotica/Coheteria-Experimental/blob/master/Fotos/soft_banco/1.png)
+Para que se comunique con el banco de prueba de motores, es necesario configurar en el programa la ip del banco. Esto se realiza yendo a opciones y haciendo click en configuraciones. Ahi se le va a abrir una ventana como se puede ver en la siguiente imagen:
+![](https://github.com/ClubdeRobotica/Coheteria-Experimental/blob/master/Fotos/soft_banco/2.png)
+Una vez que se haya cargado tanto el ip como el puerto, es necesario darle a configurar y listo. Al presionar el botón iniciar, el software va a empezar a graficar los datos que le manda el banco de pruebas.
