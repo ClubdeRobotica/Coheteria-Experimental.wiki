@@ -1,2 +1,9 @@
 # Bienvenido
+Para facilitar el acceso a las herramientas que estamos desatollando, dividimos la wiki en:
+* **[Armado de Motor](https://github.com/ClubdeRobotica/Coheteria-Experimental/wiki/Armado-de-Motor)**: En esta parte se explicará como se debe armar el motor de propelente solido.
 
+* **[Banco de Puebas de Motores](https://github.com/ClubdeRobotica/Coheteria-Experimental/wiki/Banco-de-Puebas-de-Motores)**: Para probar los motores que se encuentren construidos y para hacer el estudio de los mismo, en esta sección se explica como hacer un banco de pruebas igual al que estamos desarrollando.
+
+* **[Controlador de vuelo y estación terrena](https://github.com/ClubdeRobotica/Coheteria-Experimental/wiki/Controlador-de-vuelo-y-estaci%C3%B3n-terrena)**: 
+
+* **[Mini Lanzador](https://github.com/ClubdeRobotica/Coheteria-Experimental/wiki/Mini-Lanzador)**: 
