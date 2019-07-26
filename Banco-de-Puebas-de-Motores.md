@@ -1,4 +1,4 @@
-# Circuito electrónico: 
+# Hardware: 
 
 # Firmware
 
