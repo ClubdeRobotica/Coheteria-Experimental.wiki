@@ -1,4 +1,3 @@
-# Bienvenido
 Para facilitar el acceso a las herramientas que estamos desatollando, dividimos la wiki en:
 * **[Armado de Motor](https://github.com/ClubdeRobotica/Coheteria-Experimental/wiki/Armado-de-Motor)**: En esta parte se explicará como se debe armar el motor de propelente sólido.
 
