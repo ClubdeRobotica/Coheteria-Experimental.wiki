@@ -1,1 +1,5 @@
 # Circuito electrónico: 
+
+# Firmware
+
+# Software
