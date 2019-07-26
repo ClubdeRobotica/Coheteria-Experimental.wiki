@@ -1,4 +1,3 @@
- Vectores experimentales
 
 ## Introducción:
 Es un proyecto orientado principalmente al estudio de la construccion de cohetes para el lanzamiento de nano satelites. Como incio del proyecto lo que se busca es generar la tecnologia y documentacion necesaria para poder realizar lanzamientos de cansat (un pequeño satélite del tamaño de una lata de gaseosa). Por otro lado se busca generar mayor interes en las actividades espaciales que son muy pocas difundidas y asi ayudar con el progreso tecnológico.
