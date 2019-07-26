@@ -10,3 +10,5 @@ Al finalizar todos los pasos correctamente explicados en el **README.md** debe e
 ``` markdown
 python banco_motores.py
 ```
+Una vez realizado esto, se debe abrir una ventana como se ve a continuación:
+![](https://github.com/ClubdeRobotica/Coheteria-Experimental/blob/master/Fotos/soft_banco/1.png)
